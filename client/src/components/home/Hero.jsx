@@ -5,7 +5,7 @@ export default function Hero() {
     <section className="hero">
       <div className="wrap hero-in">
         <div>
-          <span className="pill"><i /> Web development and SEO agency</span>
+          
           <h1>Websites that win clients and <em>rank on Google.</em></h1>
           <p className="lead">We build fast React and Next.js websites, then get them found with SEO. One team, one goal: more customers for your business.</p>
           <div className="row">

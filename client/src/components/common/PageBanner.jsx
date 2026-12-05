@@ -1,9 +1,13 @@
 import Head from "./Head.jsx";
 
-export default function PageBanner({ kicker, title, intro }) {
+// variant: "powder" (default), "dark", "cherry", "split"
+export default function PageBanner({ kicker, title, intro, variant = "powder", children }) {
   return (
-    <section className="band small">
-      <div className="wrap"><Head kicker={kicker} title={title}>{intro}</Head></div>
+    <section className={`band small banner-${variant}`}>
+      <div className="wrap banner-in">
+        <Head kicker={kicker} title={title}>{intro}</Head>
+        {children && <div className="banner-extra">{children}</div>}
+      </div>
     </section>
   );
 }
